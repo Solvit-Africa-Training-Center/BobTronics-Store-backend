@@ -6,8 +6,6 @@ venv/
 env/
 
 # Environment secrets
-.env
-.env.*
 !.env.example
 
 # Local databases
@@ -20,6 +18,7 @@ staticfiles/
 media/
 
 # Editor settings
-.vscode/
 .idea/
 .kilo/
+config.bat
+node_modules
